@@ -7,3 +7,6 @@ if __name__ == "__main__":
     a = 1
     b = 2
     print(get_hypotenuse(a, b))
+
+def get_area(a, b):
+    return a * b
